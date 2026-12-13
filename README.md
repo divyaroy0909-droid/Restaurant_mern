@@ -1,4 +1,3 @@
-[restaurant_readme.md](https://github.com/user-attachments/files/36283202/restaurant_readme.md)
 # 🍽️ Saffron Table – Restaurant Ordering & Table Booking App
 
 A full-stack MERN application where customers can browse a menu, order food for delivery and reserve tables, while restaurant staff manage everything from an admin dashboard.
@@ -225,7 +224,7 @@ Open http://localhost:5173.
 
 ## 👤 Author
 
-**Divya Roy**
+**Divyanshu Roy**
 GitHub: [@divyaroy0909-droid](https://github.com/divyaroy0909-droid)
 
 ---
